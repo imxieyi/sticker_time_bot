@@ -62,4 +62,5 @@ typings/
 
 config.json
 data.json
+data.json.tmp
 log.txt

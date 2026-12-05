@@ -30,11 +30,11 @@ This is a [Telegram](https://telegram.org/) bot sending a sticker indicating tim
 **Clear alarm list:** `/clearhours`
 
 ## Environment
-- Node.js 8.0+
+- Node.js 18.2 or later
 
 ## Installation
 ```sh
-npm install
+npm ci
 ```
 
 ## Configuration
